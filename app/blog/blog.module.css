@@ -1,0 +1,75 @@
+.page {
+  display: grid;
+  gap: 1.2rem;
+  margin-top: 1.4rem;
+}
+
+.hero {
+  background: linear-gradient(150deg, #e8f8f4, #f4fcfb);
+  border: 1px solid #c7e2d9;
+  border-radius: 18px;
+  padding: 1.4rem;
+}
+
+.eyebrow {
+  color: #14755d;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.78rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero h1 {
+  margin-bottom: 0.8rem;
+  font-family: var(--font-mincho);
+}
+
+.hero p {
+  color: var(--text-muted);
+  line-height: 1.8;
+}
+
+.notice {
+  margin-top: 0.7rem;
+  color: #155f4c;
+  font-size: 0.9rem;
+}
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: var(--surface-card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 1.15rem;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  color: var(--text-muted);
+  font-size: 0.84rem;
+}
+
+.card h2 {
+  font-size: 1.1rem;
+  line-height: 1.45;
+}
+
+.link {
+  color: var(--accent);
+  font-weight: 600;
+  width: fit-content;
+}
+
+@media (max-width: 800px) {
+  .list {
+    grid-template-columns: 1fr;
+  }
+}

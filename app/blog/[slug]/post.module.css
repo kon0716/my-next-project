@@ -1,0 +1,39 @@
+.page {
+  margin-top: 1.4rem;
+}
+
+.article {
+  background: var(--surface-card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 1.4rem;
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  color: var(--text-muted);
+  font-size: 0.84rem;
+  margin-bottom: 0.8rem;
+}
+
+.article h1 {
+  font-family: var(--font-mincho);
+  margin-bottom: 1rem;
+  line-height: 1.4;
+}
+
+.notice {
+  color: #155f4c;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.content {
+  color: #2c3440;
+  line-height: 1.9;
+}
+
+.content p {
+  margin-top: 0.8rem;
+}
