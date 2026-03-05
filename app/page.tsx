@@ -4,15 +4,15 @@ import Link from "next/link";
 const highlights = [
   {
     title: "自己紹介",
-    text: "学習中の技術、専攻内容、制作課題をプロフィールページにまとめています。",
+    text: "現在の学習状況や専攻内容を、正直に分かりやすくまとめています。",
   },
   {
     title: "記事一覧",
-    text: "microCMSで管理した作品記事・技術記事・日々の学びを一覧で確認できます。",
+    text: "日々の学び、気づき、つまずきの記録を一覧で読めます。",
   },
   {
     title: "記事詳細",
-    text: "各記事の詳細ページで内容を深掘りし、制作背景や技術ポイントを読めます。",
+    text: "1つのテーマを丁寧に振り返り、次に活かすためのメモを残しています。",
   },
 ];
 
@@ -20,14 +20,11 @@ export default function Home() {
   return (
     <main className={styles.page}>
       <section className={styles.hero}>
-        <p className={styles.kicker}>Portfolio Entry Page</p>
-        <h1 className={styles.title}>
-          自分の成長と挑戦を、 ひと目で伝えるポートフォリオへ。
-        </h1>
+        <p className={styles.kicker}>Student Portfolio</p>
+        <h1 className={styles.title}>学習のHistoryと、これからの挑戦。</h1>
         <p className={styles.lead}>
-          このサイトはインターン・アルバイト・就職活動に向けた
-          自己アピール用のWebサイトです。Next.js / React / TypeScript と
-          microCMS を使って構築しています。
+          専門学生1年として、今できることと、これから伸ばしたいことを
+          一歩ずつ記録しています。小さな積み重ねを、継続して形にしていきます。
         </p>
         <div className={styles.actions}>
           <Link className={styles.primaryButton} href="/profile">
@@ -41,16 +38,16 @@ export default function Home() {
 
       <section className={styles.metrics} aria-label="学習ステータス">
         <article>
-          <p className={styles.metricValue}>Next.js</p>
-          <p className={styles.metricLabel}>App Router</p>
+          <p className={styles.metricValue}>基礎学習</p>
+          <p className={styles.metricLabel}>Python / SQL / JavaScript / HTML</p>
         </article>
         <article>
-          <p className={styles.metricValue}>TypeScript</p>
-          <p className={styles.metricLabel}>Strict Type</p>
+          <p className={styles.metricValue}>継続更新</p>
+          <p className={styles.metricLabel}>毎週の学習ログを記録</p>
         </article>
         <article>
-          <p className={styles.metricValue}>microCMS</p>
-          <p className={styles.metricLabel}>Headless CMS</p>
+          <p className={styles.metricValue}>実践重視</p>
+          <p className={styles.metricLabel}>小さな課題制作に挑戦</p>
         </article>
       </section>
 

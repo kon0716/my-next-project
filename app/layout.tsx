@@ -3,8 +3,8 @@ import Link from "next/link";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Portfolio Hub",
-  description: "エンジニア志望者向けのポートフォリオサイト",
+  title: "History",
+  description: "学習記録とプロフィール",
 };
 
 export default function RootLayout({
@@ -18,7 +18,7 @@ export default function RootLayout({
         <header className="site-header">
           <div className="site-shell site-header-inner">
             <Link href="/" className="site-logo">
-              Portfolio Hub
+              History
             </Link>
             <nav aria-label="グローバルナビゲーション">
               <ul className="site-nav-list">
@@ -40,8 +40,8 @@ export default function RootLayout({
 
         <footer className="site-footer">
           <div className="site-shell site-footer-inner">
-            <p>© 2026 Portfolio Hub</p>
-            <p>Built with Next.js + TypeScript + microCMS</p>
+            <p>© 2026 History</p>
+            <p>Small steps, every week.</p>
           </div>
         </footer>
       </body>
